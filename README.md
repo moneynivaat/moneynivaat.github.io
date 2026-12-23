@@ -1,2 +1,3 @@
-# moneynivaat.github.io
-Money Ni Vaat website
+# Money Ni Vaat
+
+Paise ki vaat, simple bhasha mein. Independent finance-education website.

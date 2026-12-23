@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://moneynivaat.github.io/sitemap.xml
